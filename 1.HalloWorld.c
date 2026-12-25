@@ -1,5 +1,5 @@
 #include <stdio.h>
 
-int main(){
-    print('hallo world');
+int main(void){
+    printf( "%s","localhost hallo world --- > server is connected");
 }
